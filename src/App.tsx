@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Navbar from './components/Navbar'
 import Dashboard from './pages/Dashboard';
 import Therapist from './pages/Therapist';
-import PatientFeedback from './components/PatientFeedback';
+
 import  Settings  from './pages/Settings';
 import Feedback from './pages/Feedback';
 

@@ -1,4 +1,4 @@
-import React from "react";
+
 import { CheckCircle, MapPin, Star, User } from "lucide-react";
 
 type Therapist = {

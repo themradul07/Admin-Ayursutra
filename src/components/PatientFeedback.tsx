@@ -1,4 +1,4 @@
-import React from "react";
+
 import { MessageSquare, Star, X } from "lucide-react";
 
 type Feedback = {
